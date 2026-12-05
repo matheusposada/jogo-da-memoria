@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória — Corinthians</title>
+    <link rel="stylesheet" href="jogoDaMemoria.css">
+</head>
+<body>
+
+    <!-- Cabeçalho fixo -->
+    <div class="cabeçalho">
+        <header>
+            <h1>Jogo da Memória</h1>
+            <a href="https://matheusposada.com" class="voltar">← Voltar ao portfólio</a>
+        </header>
+    </div>
+
+    <!-- Seletor de nível -->
+    <div class="nivel-wrap">
+        <button class="btn-nivel ativo" data-nivel="facil">Fácil</button>
+        <button class="btn-nivel" data-nivel="medio">Médio</button>
+        <button class="btn-nivel" data-nivel="dificil">Difícil</button>
+        <button class="btn-nivel" data-nivel="impossivel">Impossível</button>
+    </div>
+
+    <!-- Placar -->
+    <div class="placar">
+        <div class="placar-item">
+            <span class="label">Nível</span>
+            <span class="valor nivel-val" id="nivel-label">Fácil</span>
+        </div>
+        <div class="placar-item">
+            <span class="label">Tentativas</span>
+            <span class="valor" id="contador">0</span>
+        </div>
+        <div class="placar-item destaque">
+            <span class="label">Pares</span>
+            <span class="valor" id="pares">0/3</span>
+        </div>
+        <div class="placar-item">
+            <span class="label">Partidas</span>
+            <span class="valor" id="partidas">0</span>
+        </div>
+        <div class="placar-item">
+            <span class="label">Recorde</span>
+            <span class="valor" id="recorde">—</span>
+        </div>
+    </div>
+
+    <!-- Botão reiniciar -->
+    <div class="btn-reiniciar-wrap">
+        <button id="btn-reiniciar">↺ Nova Partida</button>
+    </div>
+
+    <!-- Mensagem de vitória -->
+    <div id="mensagem" class="escondido">
+        <p id="msg-texto"></p>
+    </div>
+
+    <!-- Tabuleiro -->
+    <div id="container"></div>
+
+    <script src="jogoDaMemoria.js"></script>
+</body>
+</html>
